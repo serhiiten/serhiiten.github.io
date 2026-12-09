@@ -40,7 +40,6 @@ a:hover { color: #f0a274; }
 .portrait {
   width: 9.5rem; height: 9.5rem; border-radius: 50%;
   object-fit: cover; object-position: 50% 12%;
-  filter: grayscale(1) contrast(1.05);
   display: block; margin: 0 auto 2rem;
 }
 h1 {
