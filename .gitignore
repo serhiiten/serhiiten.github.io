@@ -1,0 +1,6 @@
+# Private source material never belongs in this repository
+linkedin-audit*
+*.audit.md
+
+# Local tooling
+.claude/

@@ -1,0 +1,129 @@
+/* Serhii Ten — portfolio. Plain CSS, system fonts only, no external requests. */
+:root {
+  --bg: #121114;
+  --ink: #ece7df;
+  --muted: #a49d93;
+  --rule: #2e2b30;
+  --panel: #1a191d;
+  --accent: #e0834a;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 1.0625rem/1.65 var(--sans);
+}
+
+a { color: var(--accent); text-underline-offset: .18em; }
+a:hover { color: #f0a274; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.skip-link {
+  position: absolute; left: 1rem; top: -3rem;
+  background: var(--accent); color: var(--bg);
+  padding: .5rem 1rem; font-weight: 600; z-index: 10;
+}
+.skip-link:focus { top: 1rem; }
+
+.wrap { max-width: 48rem; margin: 0 auto; padding: 0 1.5rem; }
+
+/* Header */
+.site-header { text-align: center; padding: 4rem 0 3rem; }
+.portrait {
+  width: 9.5rem; height: 9.5rem; border-radius: 50%;
+  object-fit: cover; object-position: 50% 12%;
+  filter: grayscale(1) contrast(1.05);
+  display: block; margin: 0 auto 2rem;
+}
+h1 {
+  font: 400 clamp(2.4rem, 7vw, 3.6rem)/1.05 var(--serif);
+  letter-spacing: .02em; margin: 0 0 .5rem;
+}
+.aka { color: var(--muted); font-size: .95rem; margin: 0 0 1rem; }
+.role {
+  text-transform: uppercase; letter-spacing: .22em; font-size: .78rem;
+  color: var(--muted); margin: 0 0 2rem;
+}
+.lede { font-size: 1.2rem; margin: 0 auto 1.75rem; max-width: 38rem; }
+.seeking {
+  display: inline-block; border: 1px solid var(--accent);
+  padding: .6rem 1.1rem; margin: 0 0 1.75rem; max-width: 38rem;
+}
+.links {
+  list-style: none; padding: 0; margin: 0;
+  display: flex; gap: .5rem 1.5rem; justify-content: center; flex-wrap: wrap;
+  font-size: .95rem;
+}
+
+/* Sections */
+section { padding: 3rem 0; border-top: 1px solid var(--rule); }
+h2 {
+  text-align: center; text-transform: uppercase; letter-spacing: .3em;
+  font-size: .8rem; font-weight: 600; color: var(--accent); margin: 0 0 1rem;
+}
+.section-intro { text-align: center; color: var(--muted); font-size: .92rem; margin: 0 auto 2.25rem; max-width: 34rem; }
+
+/* Games, set like end credits */
+.credits { list-style: none; margin: 0; padding: 0; }
+.credit {
+  display: grid; grid-template-columns: 13rem 1fr; gap: 1.75rem;
+  padding: 1.25rem 0;
+}
+.credit + .credit { border-top: 1px dashed var(--rule); }
+.credit-role { text-align: right; color: var(--muted); font-size: .9rem; padding-top: .35rem; }
+.credit-role strong { display: block; color: var(--ink); font-weight: 500; }
+.credit h3 { font: 400 1.35rem/1.3 var(--serif); margin: 0; }
+.credit .studio { font-size: .9rem; color: var(--muted); margin: .1rem 0 .5rem; }
+.credit p { margin: 0 0 .5rem; }
+.credit ul { margin: .25rem 0 .5rem; padding-left: 1.1rem; font-size: .95rem; }
+.credit li { margin-bottom: .2rem; }
+.credit .more { font-size: .92rem; }
+
+.tag {
+  display: inline-block; vertical-align: middle;
+  font: 700 .68rem/1.5 var(--sans); letter-spacing: .08em; text-transform: uppercase;
+  padding: .05rem .45rem; border-radius: 3px; margin-left: .5rem; white-space: nowrap;
+}
+.tag-shipped { background: var(--accent); color: var(--bg); }
+.tag-handed { border: 1px solid var(--muted); color: var(--muted); }
+.tag-other { border: 1px solid var(--rule); color: var(--muted); }
+
+.store-widget {
+  display: block; width: 100%; max-width: 646px; height: 190px;
+  border: 0; margin: .75rem 0 .25rem; background: var(--panel);
+}
+
+/* Prose and lists */
+.prose { max-width: 38rem; margin: 0 auto; }
+.prose p { margin: 0 0 1rem; }
+ul.plain { max-width: 38rem; margin: 0 auto; padding-left: 1.1rem; }
+ul.plain li { margin-bottom: .4rem; }
+
+.contact { text-align: center; }
+.contact p { margin: 0 0 .5rem; }
+
+.site-footer {
+  text-align: center; color: var(--muted); font-size: .85rem;
+  padding: 2rem 0 3.5rem; border-top: 1px solid var(--rule);
+}
+
+@media (max-width: 640px) {
+  .site-header { padding-top: 2.5rem; }
+  .credit { grid-template-columns: 1fr; gap: .35rem; }
+  .credit-role { text-align: left; padding: 0; order: 2; }
+  .credit-body { display: contents; }
+  .credit-head { order: 1; }
+  .credit-rest { order: 3; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
