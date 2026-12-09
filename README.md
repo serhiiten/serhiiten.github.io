@@ -1,6 +1,6 @@
 # serhiiten.github.io
 
-Personal portfolio of Serhii Ten, Lead Narrative Designer. Plain static HTML and CSS: no build step, no frameworks, no trackers.
+Personal portfolio of Serhii Ten, Lead Narrative/Quest Designer. Plain static HTML and CSS: no build step, no frameworks, no trackers.
 
 - `index.html`: the whole page; all text lives in the HTML.
 - `styles.css`: system fonts only.
