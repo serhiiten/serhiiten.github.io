@@ -96,7 +96,6 @@ h2 {
 .tag-ea { border: 1px solid var(--accent); color: var(--accent); }
 .tag-upcoming { border: 1px solid var(--muted); color: var(--muted); }
 
-.callout { border-left: 3px solid var(--accent); padding: .25rem 0 .25rem 1rem; font-size: 1.1rem; }
 .prose ul { padding-left: 1.1rem; margin: 0 0 1rem; }
 .prose li { margin-bottom: .3rem; }
 
@@ -132,21 +131,3 @@ ul.plain li { margin-bottom: .4rem; }
   html { scroll-behavior: smooth; }
 }
 
-.practices li { margin-bottom: .6rem; }
-.practices strong { color: var(--ink); }
-
-/* Collapsible section (no JS: native details/summary) */
-.collapsible summary {
-  list-style: none; cursor: pointer; text-align: center;
-  display: flex; align-items: center; justify-content: center; gap: .6rem;
-}
-.collapsible summary::-webkit-details-marker { display: none; }
-.collapsible summary h2 { margin: 0; }
-.collapsible summary::after {
-  content: "+"; color: var(--accent); font-size: 1.1rem; line-height: 1;
-  border: 1px solid var(--accent); border-radius: 50%;
-  width: 1.4rem; height: 1.4rem; display: inline-grid; place-items: center;
-}
-.collapsible details[open] summary::after { content: "−"; }
-.collapsible details[open] summary { margin-bottom: 1.5rem; }
-.collapsible summary:hover h2 { color: #f0a274; }
