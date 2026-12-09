@@ -131,3 +131,6 @@ ul.plain li { margin-bottom: .4rem; }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+
+.practices li { margin-bottom: .6rem; }
+.practices strong { color: var(--ink); }
