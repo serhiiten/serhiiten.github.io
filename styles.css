@@ -132,3 +132,16 @@ ul.plain li { margin-bottom: .4rem; }
 
 .nowrap { white-space: nowrap; }
 .tag-course { border: 1px solid var(--ink); color: var(--ink); }
+
+/* Award laurels on game cards */
+.awards { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin: .1rem 0 .75rem; padding: 0; list-style: none; }
+.awards a { color: inherit; text-decoration: none; }
+.awards a:hover .laurel-title { color: var(--accent); }
+.laurel-branch { color: var(--muted); flex: none; }
+.laurel-branch.r { transform: scaleX(-1); }
+.laurel { display: inline-flex; align-items: center; gap: .15rem; }
+.laurel-branch { width: 1.7rem; height: 4.5rem; color: var(--ink); opacity: .8; }
+.laurel-text { display: flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.25; padding: 0 .15rem; }
+.laurel-kind { font: 700 .68rem/1.4 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
+.laurel-title { font: 400 1.2rem/1.2 var(--serif); color: var(--ink); max-width: 12rem; }
+.laurel-event { font-size: .78rem; color: var(--muted); }
