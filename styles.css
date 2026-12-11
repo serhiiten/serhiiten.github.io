@@ -145,3 +145,28 @@ ul.plain li { margin-bottom: .4rem; }
 .laurel-kind { font: 700 .68rem/1.4 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
 .laurel-title { font: 400 1.2rem/1.2 var(--serif); color: var(--ink); max-width: 12rem; }
 .laurel-event { font-size: .78rem; color: var(--muted); }
+
+/* Games: key projects left, compact cards right */
+.wrap { max-width: 74rem; }
+.site-header, main > section:not(.games), .site-footer { max-width: 48rem; margin-left: auto; margin-right: auto; }
+.col-title { text-align: left; letter-spacing: .2em; font-size: .72rem; color: var(--muted); margin: 0 0 .5rem; }
+
+.cols { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr); gap: 0 3rem; align-items: start; }
+.cols > div:last-child { border-left: 1px solid var(--rule); padding-left: 2rem; }
+
+.compact .credit { grid-template-columns: 1fr; gap: .35rem; align-content: start; }
+.compact .credit-role { text-align: left; padding: 0; order: 2; }
+.compact .credit-role strong { display: inline; }
+.compact .credit-role strong::after { content: " · "; color: var(--muted); }
+.compact .credit-body { display: contents; }
+.compact .credit-head { order: 1; }
+.compact .credit-rest { order: 3; }
+
+.compact .credit h3 { font-size: 1.15rem; }
+.compact .credit .studio, .compact .credit-role { font-size: .82rem; }
+.compact .credit p { font-size: .92rem; }
+.compact .awards { gap: .25rem .75rem; margin-bottom: .4rem; }
+.compact .laurel-branch { width: 1.2rem; height: 3.2rem; }
+.compact .laurel-title { font-size: 1rem; }
+
+@media (max-width: 1000px) { .cols { grid-template-columns: 1fr; } .cols > div:last-child { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 1.5rem; } }
